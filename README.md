@@ -7,12 +7,16 @@ It’s configured for my hardware but can be adapted to similar setups.
 
 ---
 
-# Table of contents
+## Table of Contents
 
-1. [BIOS Settings](#bios-settings)
-2. [✨ Features & What’s Working](#features-whats-working)
-3. [Configuration Highlights](#configuration-highlights)
-4. [Notes](#notes)
+- [My Hackintosh EFI – OpenCore](#my-hackintosh-efi--opencore)
+  - [Table of Contents](#table-of-contents)
+  - [BIOS Settings](#bios-settings)
+    - [Disable](#disable)
+    - [Enable](#enable)
+  - [Features \& What’s Working](#features--whats-working)
+  - [Configuration Highlights](#configuration-highlights)
+  - [Notes](#notes)
 
 ## BIOS Settings
 
@@ -46,7 +50,9 @@ It’s configured for my hardware but can be adapted to similar setups.
 
 ---
 
-## ✨ Features & What’s Working
+<a name="features--whats-working"></a>
+
+## Features & What’s Working
 
 - ✅ **Wi-Fi & Bluetooth** – Fully functional with native macOS support
 - ✅ **AirDrop & Handoff** – Works between macOS and iOS devices
@@ -57,7 +63,9 @@ It’s configured for my hardware but can be adapted to similar setups.
 
 ---
 
-## ⚙️ Configuration Highlights
+<a name="configuration-highlights"></a>
+
+## Configuration Highlights
 
 - **Bootloader:** OpenCore (latest stable version)
 - **ACPI:** Patched for hardware compatibility
@@ -66,7 +74,9 @@ It’s configured for my hardware but can be adapted to similar setups.
 
 ---
 
-## 📌 Notes
+<a name="notes"></a>
+
+## Notes
 
 - This EFI was created for **my exact hardware setup** — adjust `config.plist` and kexts for your build.
 - Back up your data before making any changes to your system.
