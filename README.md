@@ -17,6 +17,7 @@ It’s configured for my hardware but can be adapted to similar setups.
   - [Features \& What’s Working](#features--whats-working)
   - [Configuration Highlights](#configuration-highlights)
   - [Notes](#notes)
+  - [References](#references)
 
 ## BIOS Settings
 
@@ -74,3 +75,7 @@ It’s configured for my hardware but can be adapted to similar setups.
 
 - This EFI was created for **my exact hardware setup** — adjust `config.plist` and kexts for your build.
 - Back up your data before making any changes to your system.
+
+## References
+
+The base for this EFI configuration was inspired and adapted from the work of [Gabriel Luchina](https://github.com/luchina-gabriel).
