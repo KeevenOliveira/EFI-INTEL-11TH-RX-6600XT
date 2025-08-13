@@ -50,8 +50,6 @@ It’s configured for my hardware but can be adapted to similar setups.
 
 ---
 
-<a name="features--whats-working"></a>
-
 ## Features & What’s Working
 
 - ✅ **Wi-Fi & Bluetooth** – Fully functional with native macOS support
@@ -63,8 +61,6 @@ It’s configured for my hardware but can be adapted to similar setups.
 
 ---
 
-<a name="configuration-highlights"></a>
-
 ## Configuration Highlights
 
 - **Bootloader:** OpenCore (latest stable version)
@@ -73,8 +69,6 @@ It’s configured for my hardware but can be adapted to similar setups.
 - **SMBIOS:** Configured for full Apple services support
 
 ---
-
-<a name="notes"></a>
 
 ## Notes
 
